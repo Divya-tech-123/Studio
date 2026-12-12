@@ -1,4 +1,4 @@
-﻿"use client";
+"use client";
 
 import Image from "next/image";
 import Link from "next/link";
@@ -97,8 +97,7 @@ export function HomeContact() {
       <div className="pointer-events-none absolute inset-0 overflow-hidden" aria-hidden="true">
         <div ref={bgRef} className="absolute inset-[-8%] will-change-transform">
           <Image
-            src="/images/tower-dusk.png
-"
+            src="/images/tower-dusk.png"
             alt=""
             fill
             sizes="100vw"

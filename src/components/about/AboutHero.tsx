@@ -1,4 +1,4 @@
-﻿"use client";
+"use client";
 
 import Image from "next/image";
 import Link from "next/link";
@@ -229,8 +229,7 @@ export function AboutHero() {
             >
               <div className="relative aspect-[3/4] w-full overflow-hidden">
                 <Image
-                  src="/images/stair-light.png
-"
+                  src="/images/stair-light.png"
                   alt="Daylit architectural staircase and concrete threshold â€” visualisation"
                   fill
                   sizes="24vw"

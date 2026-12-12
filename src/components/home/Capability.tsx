@@ -1,4 +1,4 @@
-﻿import { ChapterEyebrow, ClipFrame } from "@/components/home/EditorialPrimitives";
+import { ChapterEyebrow, ClipFrame } from "@/components/home/EditorialPrimitives";
 import { RevealText } from "@/components/animations/RevealText";
 import { MobileSnapSlider } from "@/components/ui/MobileSnapSlider";
 
@@ -73,8 +73,7 @@ export function Capability() {
 
           <div className="lg:col-span-5">
             <ClipFrame
-              src="/images/facade-fins.png
-"
+              src="/images/facade-fins.png"
               alt="Architectural faÃ§ade fins and material precision â€” visualisation"
               className="aspect-[4/5] w-full"
               from="right"

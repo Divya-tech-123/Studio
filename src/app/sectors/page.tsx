@@ -1,4 +1,4 @@
-﻿import type { Metadata } from "next";
+import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
 import { sectors } from "@/data/sectors";
@@ -141,8 +141,7 @@ export default function SectorsPage() {
           })}
         </div>
       </section>
-      <FinalCTA image="/images/resort-dusk.png
-" />
+      <FinalCTA image="/images/resort-dusk.png" />
     </div>
   );
 }

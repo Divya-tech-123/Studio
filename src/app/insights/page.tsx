@@ -41,8 +41,7 @@ export default function InsightsPage() {
           )}
         </div>
       </section>
-      <FinalCTA image="/images/interior-light.png
-" />
+      <FinalCTA image="/images/interior-light.png" />
     </div>
   );
 }

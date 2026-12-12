@@ -1,4 +1,4 @@
-﻿"use client";
+"use client";
 
 import Image from "next/image";
 import Link from "next/link";
@@ -123,8 +123,7 @@ export function AboutClosing() {
       <div className="pointer-events-none absolute inset-0 overflow-hidden" aria-hidden="true">
         <div ref={bgRef} className="absolute inset-[-7%] will-change-transform">
           <Image
-            src="/images/resort-dusk.png
-"
+            src="/images/resort-dusk.png"
             alt="Architectural pavilions and reflecting pool at dusk â€” visualisation"
             fill
             sizes="100vw"

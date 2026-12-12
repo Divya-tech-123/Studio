@@ -1,4 +1,4 @@
-﻿import type { Metadata } from "next";
+import type { Metadata } from "next";
 import { PageHero } from "@/components/layout/PageHero";
 import { Process } from "@/components/home/Process";
 import { ChapterEyebrow, EditorialCursor } from "@/components/home/EditorialPrimitives";
@@ -43,8 +43,7 @@ export default function ProcessPage() {
         }
         intro="A defined route from first conversation to handover, with clear outputs and decisions recorded at every step."
         crumbs={[{ label: "Process" }]}
-        image="/images/construction-early.png
-"
+        image="/images/construction-early.png"
         imageAlt="Concrete frame in early construction â€” visualisation"
       />
       <div className="bg-paper">

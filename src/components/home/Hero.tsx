@@ -1,4 +1,4 @@
-﻿"use client";
+"use client";
 
 import Image from "next/image";
 import { useEffect, useRef, useState } from "react";
@@ -331,8 +331,7 @@ export function Hero() {
           className="pointer-events-none absolute inset-0 will-change-transform"
         >
           <Image
-            src="/images/hero-villa-dusk.png
-"
+            src="/images/hero-villa-dusk.png"
             alt="Completed luxury architectural residence by Studio R"
             fill
             priority
@@ -470,8 +469,7 @@ export function Hero() {
         {/* Base architectural poster so there is never a black frame on load or mobile */}
         <div className="pointer-events-none absolute inset-0">
           <Image
-            src="/images/hero-villa-dusk.png
-"
+            src="/images/hero-villa-dusk.png"
             alt="Completed luxury architectural residence by Studio R"
             fill
             priority

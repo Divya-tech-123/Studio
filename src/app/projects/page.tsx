@@ -26,8 +26,7 @@ export default function ProjectsPage() {
         crumbs={[{ label: "Projects" }]}
       />
       <FeaturedProjects showHeader={false} />
-      <FinalCTA image="/images/villa-day.png
-" />
+      <FinalCTA image="/images/villa-day.png" />
     </div>
   );
 }

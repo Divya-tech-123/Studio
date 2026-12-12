@@ -61,6 +61,23 @@ export const services: Service[] = [
     deliverables: ["Coordinated services drawings", "Equipment schedules", "Testing & commissioning records"],
     delivery: "Coordinated by Studio R with licensed engineering consultants and installers.",
   },
+  {
+    slug: "northlight-works",
+    title: "Northlight Works",
+    category: "industrial",
+    location: "Chennai, Tamil Nadu",
+    year: "Sample",
+    area: "2,40,000 sq ft",
+    sample: true,
+    summary: "A sawtooth-roof manufacturing hall lit by even north light.",
+    description: "An illustrative manufacturing facility whose sawtooth roof delivers glare-free daylight to the production floor, paired with a compact administrative block.",
+    scope: ["Architecture", "Structural steel", "Civil works", "MEP coordination"],
+    approach: "North-facing roof glazing cuts daytime lighting loads across the production floor.",
+    execution: "Steel portal frames were fabricated off-site and erected in sequence with the slab-on-grade.",
+    challenges: "Planning loading, fire egress and future expansion within one site layout.",
+    cover: "/images/industrial-day.png",
+    gallery: ["/images/construction.png", "/images/construction-early.png"],
+  },
   
 ];
 

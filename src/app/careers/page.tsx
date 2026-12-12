@@ -49,7 +49,8 @@ export default function CareersPage() {
         }
         intro="We look for people who care about how buildings are made â€” not only how they look."
         crumbs={[{ label: "Careers" }]}
-        image="/images/massing-model.webp"
+        image="/images/massing-model.png
+"
         imageAlt="Architectural massing model â€” visualisation"
       />
 
@@ -90,7 +91,8 @@ export default function CareersPage() {
             </Button>
           </div>
           <RevealImage
-            src="/images/interior-warm.webp"
+            src="/images/interior-warm.png
+"
             alt="Warm timber interior â€” visualisation"
             className="aspect-[4/5] overflow-hidden rounded-2xl lg:col-span-5 lg:col-start-8"
             label="Visualisation"

@@ -67,9 +67,9 @@ export const APPROACH_STAGES: ApproachStage[] = [
     summary:
       "Every project begins with site survey, soil, climate, and regulatory feasibility — turning ambitions and budget into a clear brief.",
     bridge: "Feasibility & Master Planning",
-    primaryImage: "/images/massing-model.webp",
+    primaryImage: "/images/massing-model.png",
     primaryAlt: "Architectural massing and site planning model — visualisation",
-    secondaryImage: "/images/landscape-court.webp",
+    secondaryImage: "/images/landscape-court.png",
     secondaryAlt: "Shaded courtyard and planted outdoor court — visualisation",
   },
   {
@@ -79,9 +79,9 @@ export const APPROACH_STAGES: ApproachStage[] = [
     summary:
       "Massing studies and spatial concepts evolve into developed architectural drawings shaped for Indian climates and long-term use.",
     bridge: "Concept to Construction Documentation",
-    primaryImage: "/images/villa-day.webp",
+    primaryImage: "/images/villa-day.png",
     primaryAlt: "Cantilevered concrete and glass residence in daylight — visualisation",
-    secondaryImage: "/images/facade-fins.webp",
+    secondaryImage: "/images/facade-fins.png",
     secondaryAlt: "Deep vertical concrete façade fins calibrated for shade — visualisation",
   },
   {
@@ -91,9 +91,9 @@ export const APPROACH_STAGES: ApproachStage[] = [
     summary:
       "Structural and mechanical, electrical, and plumbing systems are coordinated inside a single model alongside the architecture.",
     bridge: "Structure & MEP Coordination",
-    primaryImage: "/images/mep-ceiling.webp",
+    primaryImage: "/images/mep-ceiling.png",
     primaryAlt: "Coordinated mechanical and lighting ceiling services — visualisation",
-    secondaryImage: "/images/construction-early.webp",
+    secondaryImage: "/images/construction-early.png",
     secondaryAlt: "Early-stage concrete structural frame — visualisation",
   },
   {
@@ -103,9 +103,9 @@ export const APPROACH_STAGES: ApproachStage[] = [
     summary:
       "Site teams build to one shared programme with staged structural inspections, safety protocols, and regular progress reporting.",
     bridge: "Civil Works & Site Management",
-    primaryImage: "/images/construction.webp",
+    primaryImage: "/images/construction.png",
     primaryAlt: "Reinforced concrete superstructure under construction — visualisation",
-    secondaryImage: "/images/stone-detail.webp",
+    secondaryImage: "/images/stone-detail.png",
     secondaryAlt: "Full-scale natural stone junction and surface detail — visualisation",
   },
   {
@@ -115,9 +115,9 @@ export const APPROACH_STAGES: ApproachStage[] = [
     summary:
       "Interior layouts, lighting, bespoke joinery, and landscape courtyards are resolved as a seamless continuation of the building.",
     bridge: "Joinery, Lighting & Handover",
-    primaryImage: "/images/interior-warm.webp",
+    primaryImage: "/images/interior-warm.png",
     primaryAlt: "Timber-lined architectural living pavilion — visualisation",
-    secondaryImage: "/images/interior-light.webp",
+    secondaryImage: "/images/interior-light.png",
     secondaryAlt: "Calm daylit architectural interior space — visualisation",
   },
 ];
@@ -130,7 +130,7 @@ export const COMMITMENT_PILLARS: CommitmentPillar[] = [
     kicker: "Tested at full scale",
     description:
       "Stone varies from block to block, and light alters every junction. Full-size sample panels on site align client, architect, and artisan before installation begins.",
-    image: "/images/stone-detail.webp",
+    image: "/images/stone-detail.png",
     alt: "Natural stone cladding and architectural material junction — visualisation",
     caption: "Plate 01 · Natural Stone & Junction Study",
   },
@@ -141,7 +141,7 @@ export const COMMITMENT_PILLARS: CommitmentPillar[] = [
     kicker: "Resolved to the millimetre",
     description:
       "Clean stairwells, flush thresholds, and quiet ceilings are never accidental — they are the direct result of resolving structure and services before finishes begin.",
-    image: "/images/stair-light.webp",
+    image: "/images/stair-light.png",
     alt: "Daylit architectural staircase and concrete volume — visualisation",
     caption: "Plate 02 · Daylight & Structural Threshold",
   },
@@ -152,7 +152,7 @@ export const COMMITMENT_PILLARS: CommitmentPillar[] = [
     kicker: "Aligned under one programme",
     description:
       "Studio R leads architecture, interiors, coordination, and site management, integrating vetted specialist partners for glazing, stone, MEP, and landscape under one standard.",
-    image: "/images/mep-ceiling.webp",
+    image: "/images/mep-ceiling.png",
     alt: "Clean coordinated ceiling plane and integrated services — visualisation",
     caption: "Plate 03 · Coordinated Services Plane",
   },

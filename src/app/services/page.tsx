@@ -32,7 +32,8 @@ export default function ServicesPage() {
         </div>
       </section>
       <Capability />
-      <FinalCTA image="/images/construction.webp" />
+      <FinalCTA image="/images/construction.png
+" />
     </div>
   );
 }

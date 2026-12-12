@@ -1,4 +1,5 @@
-"""Render procedural architectural visualisations to public/images/*.webp.
+"""Render procedural architectural visualisations to public/images/*.png
+.
 Usage: python3 tools/render/render.py [name ...]   (run from project root)"""
 import sys, subprocess, time, io, random
 from pathlib import Path
@@ -55,7 +56,8 @@ def main():
                 pg.on('pageerror', lambda e: errs.append(str(e)))
                 pg.goto(f'http://127.0.0.1:8765/tools/render/render.html?scene={sc}&v={v}&w={w}&h={h}')
                 pg.wait_for_function('window.__done === true', timeout=180000)
-                post(pg.screenshot(), out / f'{n}.webp')
+                post(pg.screenshot(), out / f'{n}.png
+')
                 print('ok', n, errs[:2]); pg.close()
             b.close()
     finally:

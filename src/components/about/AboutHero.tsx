@@ -160,7 +160,7 @@ export function AboutHero() {
       <div className="pointer-events-none absolute inset-0 overflow-hidden" aria-hidden="true">
         <div ref={backdropRef} className="absolute inset-[-6%] will-change-transform">
           <Image
-            src="/images/hero-villa-dusk.webp"
+            src="/images/hero-villa-dusk.png"
             alt="Cantilevered concrete and glass residence at dusk â€” visualisation"
             fill
             preload
@@ -229,7 +229,8 @@ export function AboutHero() {
             >
               <div className="relative aspect-[3/4] w-full overflow-hidden">
                 <Image
-                  src="/images/stair-light.webp"
+                  src="/images/stair-light.png
+"
                   alt="Daylit architectural staircase and concrete threshold â€” visualisation"
                   fill
                   sizes="24vw"

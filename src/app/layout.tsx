@@ -16,9 +16,9 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Studio R — From Ground to Grandeur",
     description: "One Vision. One Team. Complete Execution.",
-    images: ["/images/hero-villa-dusk.webp"],
+    images: ["/images/hero-villa-dusk.png"],
   },
-};
+}
 
 export const viewport: Viewport = {
   themeColor: "#f8f6f1",

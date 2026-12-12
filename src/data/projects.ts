@@ -20,8 +20,8 @@ export const projects: Project[] = [
     approach: "The plan is organised around a single long courtyard that brings cross-ventilation and controlled daylight into every room. The upper floor is a deep concrete box that shades the glazed ground floor from the afternoon sun.",
     execution: "A post-tensioned slab allows the 6 m cantilever while keeping the ground floor free of columns along the garden edge. Stone walls were mocked up on site before full installation.",
     challenges: "Balancing a column-free garden façade with seismic and wind loads required close coordination between architecture, structure and the glazing supplier.",
-    cover: "/images/villa-day.webp",
-    gallery: ["/images/hero-villa-dusk.webp", "/images/interior-warm.webp", "/images/landscape-court.webp", "/images/stone-detail.webp"],
+    cover: "/images/villa-day.png",
+    gallery: ["/images/hero-villa-dusk.png", "/images/interior-warm.png", "/images/landscape-court.png", "/images/stone-detail.png"],
   },
   {
     slug: "meridian-office-tower",
@@ -37,8 +37,8 @@ export const projects: Project[] = [
     approach: "Fin depth and spacing were tuned per orientation to reduce cooling loads without sacrificing views.",
     execution: "Precast fin elements were sequenced with floor slab pours to keep the façade within one floor of the structure.",
     challenges: "Integrating façade maintenance access into a deep fin system without visible clutter.",
-    cover: "/images/tower-day.webp",
-    gallery: ["/images/tower-dusk.webp", "/images/facade-fins.webp", "/images/mep-ceiling.webp"],
+    cover: "/images/tower-day.png",
+    gallery: ["/images/tower-dusk.png", "/images/facade-fins.png", "/images/mep-ceiling.png"],
   },
   {
     slug: "riverside-pavilions",
@@ -54,8 +54,8 @@ export const projects: Project[] = [
     approach: "Thin, deep roof plates and timber screens provide shade and privacy while keeping the pavilions visually light.",
     execution: "Pavilions repeat a single structural module so construction could proceed in parallel crews.",
     challenges: "Coastal humidity informed every material choice, from timber species to fixings.",
-    cover: "/images/resort-dusk.webp",
-    gallery: ["/images/landscape-court.webp", "/images/interior-warm.webp"],
+    cover: "/images/resort-dusk.png",
+    gallery: ["/images/landscape-court.png", "/images/interior-warm.png"],
   },
   {
     slug: "lumen-diagnostic-centre",
@@ -71,8 +71,8 @@ export const projects: Project[] = [
     approach: "Patient and staff circulation are fully separated, with waiting areas placed along the daylit façade.",
     execution: "Services-heavy zones were coordinated in 3D before any ceiling was closed.",
     challenges: "Accommodating heavy imaging equipment and shielding requirements within a tight structural grid.",
-    cover: "/images/clinic-day.webp",
-    gallery: ["/images/interior-light.webp", "/images/mep-ceiling.webp"],
+    cover: "/images/clinic-day.png",
+    gallery: ["/images/interior-light.png", "/images/mep-ceiling.png"],
   },
   {
     slug: "colonnade-learning-campus",
@@ -88,8 +88,8 @@ export const projects: Project[] = [
     approach: "A single heavy roof plane provides shade and rainwater collection across the whole teaching wing.",
     execution: "Slender columns were cast in reusable steel formwork for consistent finish across 29 bays.",
     challenges: "Maintaining thermal comfort without full air-conditioning in a hot, dry climate.",
-    cover: "/images/campus-day.webp",
-    gallery: ["/images/stair-light.webp", "/images/landscape-court.webp"],
+    cover: "/images/campus-day.png",
+    gallery: ["/images/stair-light.png", "/images/landscape-court.png"],
   },
   {
     slug: "northlight-works",
@@ -105,8 +105,8 @@ export const projects: Project[] = [
     approach: "North-facing roof glazing cuts daytime lighting loads across the production floor.",
     execution: "Steel portal frames were fabricated off-site and erected in sequence with the slab-on-grade.",
     challenges: "Planning loading, fire egress and future expansion within one site layout.",
-    cover: "/images/industrial-day.webp",
-    gallery: ["/images/construction.webp", "/images/construction-early.webp"],
+    cover: "/images/industrial-day.png",
+    gallery: ["/images/construction.png", "/images/construction-early.png"],
   },
 ];
 

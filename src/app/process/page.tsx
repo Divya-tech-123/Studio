@@ -43,7 +43,8 @@ export default function ProcessPage() {
         }
         intro="A defined route from first conversation to handover, with clear outputs and decisions recorded at every step."
         crumbs={[{ label: "Process" }]}
-        image="/images/construction-early.webp"
+        image="/images/construction-early.png
+"
         imageAlt="Concrete frame in early construction â€” visualisation"
       />
       <div className="bg-paper">

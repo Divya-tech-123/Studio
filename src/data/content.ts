@@ -21,7 +21,7 @@ export const insights: Insight[] = [
     date: "2026-11-18",
     readTime: "6 min read",
     excerpt: "When the people drawing the building also answer for building it, decisions are tested against cost and sequence much earlier.",
-    image: "/images/construction.webp",
+    image: "/images/construction.png",
     body: [
       { text: "In a traditional procurement route, design and construction are separate contracts. Gaps between them — an unresolved junction, a service route without space — are discovered on site, where they cost the most to fix." },
       { heading: "One line of accountability", text: "An integrated design-build team carries a single responsibility from brief to handover. Buildability, cost and programme are reviewed during design rather than after tender." },
@@ -36,7 +36,7 @@ export const insights: Insight[] = [
     date: "2026-10-30",
     readTime: "5 min read",
     excerpt: "Deep overhangs, screens and courtyards can do much of the work air-conditioning is usually asked to do.",
-    image: "/images/facade-fins.webp",
+    image: "/images/facade-fins.png",
     body: [
       { text: "India spans hot-dry, warm-humid, composite and temperate climates. Each asks for a different architectural response, but most begin with keeping direct sun off glass." },
       { heading: "Orientation and screens", text: "Fins, jaalis and deep reveals tuned to each façade reduce solar gain while preserving daylight and views." },
@@ -50,7 +50,7 @@ export const insights: Insight[] = [
     date: "2026-09-22",
     readTime: "4 min read",
     excerpt: "A full-size sample panel on site settles questions that drawings and renders cannot.",
-    image: "/images/stone-detail.webp",
+    image: "/images/stone-detail.png",
     body: [
       { text: "Stone varies from block to block. Joints read differently at full scale. Light changes everything. A mock-up lets client, designer and installer agree on the standard before work begins." },
       { heading: "What we mock up", text: "Stone cladding, façade junctions, joinery corners and specialist finishes — anywhere the finish is the design." },

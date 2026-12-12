@@ -141,7 +141,8 @@ export default function SectorsPage() {
           })}
         </div>
       </section>
-      <FinalCTA image="/images/resort-dusk.webp" />
+      <FinalCTA image="/images/resort-dusk.png
+" />
     </div>
   );
 }

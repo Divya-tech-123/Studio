@@ -206,7 +206,8 @@ export function AboutPhilosophy() {
           <div className="relative lg:col-span-5 lg:col-start-8">
             <div className="relative ml-auto w-full lg:w-[92%]">
               <ClipFrame
-                src="/images/interior-warm.webp"
+                src="/images/interior-warm.png
+"
                 alt="Timber-lined living pavilion shaped by daylight â€” visualisation"
                 className="aspect-[4/5] w-full"
                 sizes="(min-width: 1024px) 38vw, 100vw"
@@ -222,7 +223,8 @@ export function AboutPhilosophy() {
             >
               <div className="relative aspect-[16/10] w-full overflow-hidden">
                 <Image
-                  src="/images/facade-fins.webp"
+                  src="/images/facade-fins.png
+"
                   alt="Deep vertical concrete faÃ§ade fins designed for passive shading â€” visualisation"
                   fill
                   sizes="(min-width: 1024px) 360px, 82vw"

@@ -331,7 +331,8 @@ export function Hero() {
           className="pointer-events-none absolute inset-0 will-change-transform"
         >
           <Image
-            src="/images/hero-villa-dusk.webp"
+            src="/images/hero-villa-dusk.png
+"
             alt="Completed luxury architectural residence by Studio R"
             fill
             priority
@@ -467,14 +468,17 @@ export function Hero() {
         }
       >
         {/* Base architectural poster so there is never a black frame on load or mobile */}
-        <Image
-          src="/images/hero-villa-dusk.webp"
-          alt="Completed luxury architectural residence by Studio R"
-          fill
-          priority
-          sizes="(min-width: 768px) 100vw, 1px"
-          className="object-cover"
-        />
+        <div className="pointer-events-none absolute inset-0">
+          <Image
+            src="/images/hero-villa-dusk.png
+"
+            alt="Completed luxury architectural residence by Studio R"
+            fill
+            priority
+            sizes="(min-width: 768px) 100vw, 1px"
+            className="object-cover"
+          />
+        </div>
 
         {/* Scroll-driven cinematic film on desktop/laptop */}
         {interactive && (

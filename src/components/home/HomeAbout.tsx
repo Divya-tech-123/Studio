@@ -145,7 +145,8 @@ export function HomeAbout() {
           <div className="relative lg:col-span-6 lg:col-start-7">
             <div className="relative ml-auto w-full lg:w-[92%]">
               <ClipFrame
-                src="/images/interior-warm.webp"
+                src="/images/interior-warm.png
+"
                 alt="Timber-lined architectural interior living pavilion â€” visualisation"
                 className="aspect-[4/5] w-full"
                 sizes="(min-width: 1024px) 44vw, 100vw"
@@ -162,7 +163,8 @@ export function HomeAbout() {
             >
               <div className="relative aspect-[3/4] overflow-hidden">
                 <Image
-                  src="/images/stone-detail.webp"
+                  src="/images/stone-detail.png
+"
                   alt="Architectural stonework and material junction â€” visualisation"
                   fill
                   sizes="(min-width: 768px) 260px, 70vw"

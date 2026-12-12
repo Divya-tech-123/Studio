@@ -37,7 +37,8 @@ export function BrandIntro() {
           </TextLink>
         </div>
         <div className="relative">
-          <RevealImage src="/images/interior-warm.webp" alt="Warm timber-lined living space â€” visualisation" className="aspect-[4/5] w-full overflow-hidden rounded-2xl sm:aspect-[5/4] lg:aspect-[4/5]" sizes="(min-width:1024px) 45vw, 100vw" label="Visualisation" parallax={6} />
+          <RevealImage src="/images/interior-warm.png
+" alt="Warm timber-lined living space â€” visualisation" className="aspect-[4/5] w-full overflow-hidden rounded-2xl sm:aspect-[5/4] lg:aspect-[4/5]" sizes="(min-width:1024px) 45vw, 100vw" label="Visualisation" parallax={6} />
           <div className="absolute -bottom-6 -left-4 hidden max-w-[15rem] rounded-xl border border-line bg-white p-4 shadow-[0_18px_40px_-28px_rgba(16,16,16,0.45)] sm:block lg:-left-10">
             <p className="text-sm font-semibold text-ink">Design + build together</p>
             <p className="mt-1 text-sm text-muted">Fewer surprises on site, because buildability is checked while we design.</p>

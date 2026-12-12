@@ -6,7 +6,7 @@ import { site } from "@/data/site";
 import { whatsappLink } from "@/lib/utils";
 
 export function FinalCTA({
-  image = "/images/hero-villa-dusk.webp",
+  image = "/images/hero-villa-dusk.png",
   eyebrow = "Next Step",
   title = "Let's build something exceptional.",
   description = "Share your site, ambition, and timeline. Our architects and project leads respond with clear next steps â€” whether you need full design-build delivery or a single discipline.",

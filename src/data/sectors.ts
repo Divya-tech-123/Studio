@@ -6,7 +6,7 @@ export const sectors: Sector[] = [
     title: "Residential",
     tagline: "Private homes, villas and residences.",
     description: "Homes designed around the people who live in them — light, privacy, climate and craft brought together from plot to key handover.",
-    image: "/images/villa-day.webp",
+    image: "/images/villa-day.png",
     focus: ["Private villas", "Luxury residences", "Farmhouses", "Residential interiors"],
   },
   {
@@ -14,7 +14,7 @@ export const sectors: Sector[] = [
     title: "Commercial",
     tagline: "Workplaces, offices and mixed-use buildings.",
     description: "Commercial buildings planned for efficiency, flexibility and presence, with services coordinated for long-term performance.",
-    image: "/images/tower-day.webp",
+    image: "/images/tower-day.png",
     focus: ["Office buildings", "Corporate interiors", "Retail & showrooms", "Mixed-use developments"],
   },
   {
@@ -22,7 +22,7 @@ export const sectors: Sector[] = [
     title: "Hospitality",
     tagline: "Hotels, resorts and restaurants.",
     description: "Guest experiences shaped by atmosphere and operational logic — from arrival sequence to back-of-house.",
-    image: "/images/resort-dusk.webp",
+    image: "/images/resort-dusk.png",
     focus: ["Boutique hotels", "Resorts", "Restaurants & cafés", "Clubhouses"],
   },
   {
@@ -30,7 +30,7 @@ export const sectors: Sector[] = [
     title: "Healthcare",
     tagline: "Clinics, diagnostics and care facilities.",
     description: "Calm, hygienic and highly serviced environments where planning supports clinical workflow and patient dignity.",
-    image: "/images/clinic-day.webp",
+    image: "/images/clinic-day.png",
     focus: ["Clinics", "Diagnostic centres", "Wellness facilities", "Healthcare interiors"],
   },
   {
@@ -38,7 +38,7 @@ export const sectors: Sector[] = [
     title: "Institutional",
     tagline: "Education, culture and civic spaces.",
     description: "Durable, generous buildings for learning and gathering, designed for daylight, ventilation and heavy daily use.",
-    image: "/images/campus-day.webp",
+    image: "/images/campus-day.png",
     focus: ["Schools & campuses", "Training centres", "Cultural spaces", "Community buildings"],
   },
   {
@@ -46,7 +46,7 @@ export const sectors: Sector[] = [
     title: "Industrial",
     tagline: "Factories, warehouses and logistics.",
     description: "Robust industrial facilities delivered with structural efficiency, safe circulation and services planned around process.",
-    image: "/images/industrial-day.webp",
+    image: "/images/industrial-day.png",
     focus: ["Manufacturing units", "Warehousing", "Logistics facilities", "Administrative blocks"],
   },
 ];

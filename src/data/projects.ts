@@ -108,6 +108,7 @@ export const projects: Project[] = [
     cover: "/images/industrial-day.png",
     gallery: ["/images/construction.png", "/images/construction-early.png"],
   },
+  
 ];
 
 export const getProject = (slug: string) => projects.find((p) => p.slug === slug);

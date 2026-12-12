@@ -61,18 +61,7 @@ export const services: Service[] = [
     deliverables: ["Coordinated services drawings", "Equipment schedules", "Testing & commissioning records"],
     delivery: "Coordinated by Studio R with licensed engineering consultants and installers.",
   },
-  {
-    slug: "finishing-specialist-works",
-    number: "06",
-    title: "Finishing & Specialist Works",
-    short: "Stone, façade, metalwork and specialist finishes executed to the standard that was drawn.",
-    description:
-      "The final layer is where quality is most visible. We manage specialist trades — natural stone, façade systems, metal and glass, specialist coatings — through samples, mock-ups and approvals before installation.",
-    image: "/images/stone-detail.png",
-    capabilities: ["Natural stone & cladding", "Façade & glazing systems", "Architectural metalwork", "Specialist coatings", "Mock-ups & sample approvals", "Snagging & handover"],
-    deliverables: ["Approved samples & mock-ups", "Installation records", "Snag list close-out"],
-    delivery: "Supervised by Studio R; executed by specialist trade partners.",
-  },
+  
 ];
 
 export const getService = (slug: string) => services.find((s) => s.slug === slug);

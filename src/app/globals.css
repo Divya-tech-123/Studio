@@ -1,26 +1,175 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+/*
+ * Studio R — light theme.
+ * Warm paper backgrounds, near-black text, brand stone for surfaces and a bronze accent
+ * for links and highlights. Labels are sentence case; type is sized for reading first.
+ */
+@theme {
+  /* brand */
+  --color-ink: #101010;
+  --color-charcoal: #252525;
+  --color-stone: #c8c1b6;
+  --color-ivory: #f5f3ee;
+  --color-body: #333333;
+
+  /* light theme surfaces */
+  --color-paper: #f8f6f1;
+  --color-sand: #efe9e0;
+  --color-clay: #e4dccf;
+  --color-muted: #6b645b;
+  --color-line: #e2dbd0;
+
+  /* accent */
+  --color-bronze: #8b5e34;
+  --color-bronze-soft: #b48a5a;
+  --color-bronze-wash: #f3e8da;
+
+  --font-serif: var(--font-dm-serif), "DM Serif Display", Georgia, serif;
+  --font-sans: var(--font-plus-jakarta), "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-mono: var(--font-plus-jakarta), "Plus Jakarta Sans", system-ui, sans-serif;
+
+  --ease-architect: cubic-bezier(0.77, 0, 0.175, 1);
+  --ease-out-soft: cubic-bezier(0.22, 1, 0.36, 1);
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+@layer base {
+  html {
+    -webkit-text-size-adjust: 100%;
+    text-rendering: optimizeLegibility;
+    scroll-padding-top: 6rem;
+  }
+  body {
+    background: var(--color-paper);
+    color: var(--color-body);
+    font-family: var(--font-sans);
+    font-size: clamp(0.9375rem, 0.2vw + 0.89rem, 1.0125rem);
+    line-height: 1.68;
+    letter-spacing: -0.006em;
+    -webkit-font-smoothing: antialiased;
+    overflow-x: clip;
+  }
+  h1,
+  h2,
+  h3 {
+    color: var(--color-ink);
+  }
+  ::selection {
+    background: var(--color-bronze-wash);
+    color: var(--color-ink);
+  }
+  :focus-visible {
+    outline: 2px solid var(--color-bronze);
+    outline-offset: 3px;
+    border-radius: 4px;
   }
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+/* Lenis */
+html.lenis,
+html.lenis body {
+  height: auto;
+}
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+.lenis.lenis-smooth [data-lenis-prevent] {
+  overscroll-behavior: contain;
+}
+.lenis.lenis-stopped {
+  overflow: clip;
+}
+
+@utility wrap {
+  margin-inline: auto;
+  width: 100%;
+  max-width: 80rem;
+  padding-inline: 1.25rem;
+  @media (width >= 40rem) {
+    padding-inline: 2rem;
+  }
+  @media (width >= 64rem) {
+    padding-inline: 2.5rem;
+  }
+}
+/* Small section label: Plus Jakarta Sans, measured architectural tracking. */
+@utility eyebrow {
+  font-family: var(--font-sans);
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+@utility display {
+  font-family: var(--font-serif);
+  font-weight: 400;
+  line-height: 1.0;
+  letter-spacing: -0.02em;
+}
+@utility type-xl {
+  font-family: var(--font-serif);
+  font-weight: 400;
+  line-height: 1.03;
+  letter-spacing: -0.018em;
+  font-size: clamp(2.05rem, 4.3vw, 3.85rem);
+  text-wrap: balance;
+}
+@utility type-lg {
+  font-family: var(--font-serif);
+  font-weight: 400;
+  line-height: 1.06;
+  letter-spacing: -0.014em;
+  font-size: clamp(1.7rem, 3.1vw, 2.75rem);
+  text-wrap: balance;
+}
+@utility type-md {
+  font-family: var(--font-serif);
+  font-weight: 400;
+  line-height: 1.14;
+  letter-spacing: -0.01em;
+  font-size: clamp(1.38rem, 2.05vw, 2.0rem);
+  text-wrap: balance;
+}
+@utility type-sm {
+  font-family: var(--font-serif);
+  font-weight: 400;
+  line-height: 1.2;
+  letter-spacing: -0.006em;
+  font-size: clamp(1.15rem, 1.4vw, 1.42rem);
+}
+@utility lede {
+  font-family: var(--font-sans);
+  font-weight: 400;
+  font-size: clamp(0.96rem, 1vw, 1.1rem);
+  line-height: 1.7;
+}
+@utility grade {
+  filter: saturate(0.85) contrast(1.03) brightness(1.04);
+}
+@utility blueprint-grid {
+  background-image:
+    linear-gradient(rgba(139, 94, 52, 0.07) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(139, 94, 52, 0.07) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+@utility card {
+  background: #fff;
+  border: 1px solid var(--color-line);
+  border-radius: 14px;
+}
+
+/* SplitText line masks */
+.split-line {
+  overflow: clip;
+  padding-bottom: 0.08em;
+  margin-bottom: -0.08em;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    transition-duration: 0.001ms !important;
+  }
 }

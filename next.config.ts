@@ -1,9 +1,13 @@
 import type { NextConfig } from "next";
 
+// STATIC_EXPORT=1 produces a fully static site in out/ (used for preview hosting).
+const isExport = process.env.STATIC_EXPORT === "1";
+
 const nextConfig: NextConfig = {
-  /* config options here */
-  cacheComponents: true,
-  partialPrefetching: true,
+  // Cache Components can't be combined with static export yet, so preview builds turn it off.
+  cacheComponents: !isExport,
+  partialPrefetching: !isExport,
+  ...(isExport ? { output: "export", trailingSlash: true, images: { unoptimized: true } } : {}),
   turbopack: {
     rules: {
       "*.css": {
